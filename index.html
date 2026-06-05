@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex Generation Info System</title>
+    <link rel="icon" type="image/png" href="images/pokedex_logo.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a class="navbar-brand" href="index.html" data-route>
+                <img src="images/pokedex_logo.png" alt="Logo" class="logo-img">
+                <span>Pokedex System</span>
+            </a>
+            <a href="index.html?view=management" class="nav-management" data-route>Manage Images</a>
+        </div>
+    </nav>
+
+    <main class="container page-shell">
+        <div id="alerts" class="alerts"></div>
+        <section id="app" aria-live="polite"></section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p class="mb-0">&copy; <span id="year"></span> Pokedex Generation Info System - Student Project</p>
+            <small>Gotta catch 'em all!</small>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
